@@ -1,7 +1,7 @@
 ---
 export const prerender = false;
 
-import "../../styles/global.css";
+import Layout from "../../layouts/Layout.astro";
 import Dashboard from "../../components/Dashboard";
 
 const user = Astro.locals.user;
@@ -11,4 +11,6 @@ if (!user) {
 }
 ---
 
-<Dashboard client:load />
+<Layout>
+  <Dashboard client:only="react" />
+</Layout>
