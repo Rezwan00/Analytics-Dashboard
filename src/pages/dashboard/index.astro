@@ -1,0 +1,14 @@
+---
+export const prerender = false;
+
+import "../../styles/global.css";
+import Dashboard from "../../components/Dashboard";
+
+const user = Astro.locals.user;
+
+if (!user) {
+  return Astro.redirect("/login");
+}
+---
+
+<Dashboard client:load />

@@ -12,19 +12,28 @@
     "astro": "astro"
   },
   "dependencies": {
+    "@astrojs/node": "^10.0.4",
     "@astrojs/react": "^5.0.3",
     "@tailwindcss/vite": "^4.2.2",
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
     "astro": "^6.1.5",
+    "bcrypt": "^6.0.0",
+    "better-auth": "^1.6.2",
+    "dotenv": "^17.4.1",
+    "drizzle-orm": "^0.45.2",
+    "pg": "^8.20.0",
     "react": "^19.2.5",
     "react-dom": "^19.2.5",
     "tailwindcss": "^4.2.2",
     "zustand": "^5.0.12"
   },
-  
   "overrides": {
     "vite": "^7"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/pg": "^8.20.0",
+    "drizzle-kit": "^0.31.10"
   }
-
 }
